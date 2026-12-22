@@ -4,7 +4,7 @@ Gra przeglądarkowa 2D w jednym pliku `index.html` (HTML5 Canvas, bez bibliotek)
 
 https://nonahex-4.github.io/symulator-olsztyna/
 
-<img width="518" height="717" alt="image" src="https://github.com/user-attachments/assets/8f392b48-6703-44bd-8b7d-ce1811660d8f" />
+<img width="967" height="904" alt="image" src="https://github.com/user-attachments/assets/4c851447-6762-4d84-bf0f-73bb7c39924f" />
 
 ## Zasady
 
